@@ -14,3 +14,7 @@ data.
 on file size, date created and date modified so that I can easily control data storage
 * As a user, I want to indicate folders not to backup so that my
 backup drive isn't filled up with things I don't need saved.
+
+
+** User Stories **
+
