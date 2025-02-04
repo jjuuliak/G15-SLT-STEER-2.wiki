@@ -18,3 +18,39 @@ backup drive isn't filled up with things I don't need saved.
 
 **User Stories**
 
+### User profile
+
+* As a user, I want to sign up to the application with email+password / google services so that I can create an account
+* As a user, i want to log in so that I can access my account and use the application
+* As a user I want to receive an email confirmation after signing up so that can verify/check my account is linked to my email correctly
+* As a user I want to be able to change my password (?with an email link?) so that I get access to my account if I forget the password
+* As a user, I want to update my profile information and profile data so that the information is up-to-date and relevant
+* As a heart disease patient-user I want input basic medical information and data into my account like weight, height, allergies, heart condition, etc so that I don't have to input this information for each conversation I have with the chatbot
+
+### Patient / Chatbot interaction
+
+* As a heart disease patient-user, I want to describe my symptoms to the chatbot so that I can receive more personalized lifestyle recommendations
+* As a heart disease patient-user, I want  to input my medical documents to the chatbot as files so that I can receive more personalized lifestyle recommendations
+* As a heart disease patient-user I want the chatbot to recommend personalized exercise routines that take into account my condition so that I can keep fit without injuries or overexertion
+* As a heart disease patient-user I want the chatbot to recommend meal plans based on my dietary preferences and allergies so that I can eat healthier
+* As a heart disease patient-user, I want to be able to receive recommendations for different timelines (1 week, 1 month, etc) so that the recommendations fit my life better
+* As a heart disease patient-user I want the bot to recognize severe or serious symptoms and recommend me to call 112/911 so that I can get help
+* As a heart disease patient-user I want the chatbot to answer my heart disease related questions so that I can learn about my condition more
+* As a heart disease patient-user I want to input sudden changes in my health / new symptoms so that the chatbot could compare this new information to earlier provided information and receive updated lifestyle recommendations
+
+
+### Usability
+
+* As a new user, I want an introduction / instructions to the app/chatbot so that I understand immediately how to use it
+* As a blind user, I want the app/site to be work well with screen readers So that I can navigate through it easily
+
+### data security
+
+* As a user, I want my data and personl information to be stored securely so that no one else can view my medical data and other profile information
+* As a user I want to control what data is stored or collected of me so that I feel more safe/comfortable/at ease using the app
+* As a user I want to to able to delete my health data and previous chat interactions/sessions so that I have control of my data and information
+
+
+### Other
+
+* As a user, I want to be able to see my chat history sessions with the chatbot so that I can come back to and reread and revise previous lifestyle recommendations
