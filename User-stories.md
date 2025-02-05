@@ -48,7 +48,7 @@ backup drive isn't filled up with things I don't need saved.
 * As a user, I want to set my language preferences and chat with the bot in that language so that there's no language barrier
 * As an older user, I want the text to be large and clear so that I can read the chat and navigate the app easily
 
-### data security and privacy
+### Data security and privacy
 
 * As a user, I want my data and personl information to be stored securely so that no one else can view my medical data and other profile information
 * As a user I want to control what data is stored or collected of me so that I feel more safe/comfortable/at ease using the app
@@ -59,3 +59,4 @@ backup drive isn't filled up with things I don't need saved.
 ### Other
 
 * As a user, I want to be able to see my chat history sessions with the chatbot so that I can come back to and reread and revise previous lifestyle recommendations
+* As a user, I want to bookmark chatbot responses or entire conversations so that I find desired past conversations and messages easily
