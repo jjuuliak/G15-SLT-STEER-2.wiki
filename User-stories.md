@@ -36,18 +36,24 @@ backup drive isn't filled up with things I don't need saved.
 * As a heart disease patient-user I want the bot to recognize severe or serious symptoms and recommend me to call 112/911 so that I can get help
 * As a heart disease patient-user I want the chatbot to answer my heart disease related questions so that I can learn about my condition more
 * As a heart disease patient-user I want to input sudden changes in my health / new symptoms so that the chatbot could compare this new information to earlier provided information and receive updated lifestyle recommendations
+* As a heart disease patient-user, I want to input my past steps taken and input whether I completed or didn't earlier recommendations so that I can receive more updated recommendations that take into account my history
+* As a heart disease patient-user, I want to ask and receive alternative recommendations if I can't complete some of them so that in the end I get recommendations that are suited for me
+* As a heart disease patient-user, I want the chatbot to suggest seeking medical help if my symptoms history shows serious worsening so that I get medical help in time
 
 
 ### Usability
 
 * As a new user, I want an introduction / instructions to the app/chatbot so that I understand immediately how to use it
 * As a blind user, I want the app/site to be work well with screen readers So that I can navigate through it easily
+* As a user, I want to set my language preferences and chat with the bot in that language so that there's no language barrier
+* As an older user, I want the text to be large and clear so that I can read the chat and navigate the app easily
 
-### data security
+### data security and privacy
 
 * As a user, I want my data and personl information to be stored securely so that no one else can view my medical data and other profile information
 * As a user I want to control what data is stored or collected of me so that I feel more safe/comfortable/at ease using the app
 * As a user I want to to able to delete my health data and previous chat interactions/sessions so that I have control of my data and information
+* As a user I want to receive an email if my account is accessed from a new location so that I can do something to secure my account
 
 
 ### Other
