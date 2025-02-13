@@ -4,7 +4,7 @@ This project runs on Docker so you will want to first make sure you have Docker 
 
 # Environment config
 
-Before first run, your will need to set a few values in `.env` file. An example file called `.env.example` showing the structure can be found in the main project folder. You can rename it to `.env` and add the values inside.
+Before first run, your will need to set a few values in `.env` file. An example file called `.env.example` showing the structure can be found in the main project folder. You can rename it to `.env` and add values for following fields inside:
 
 ### API_KEY
 
@@ -12,15 +12,15 @@ Google AI Studio API key. Obtained from https://aistudio.google.com/apikey
 
 ### MONGO_USER
 
-MongoDB username. You can make your own but changing it after first run does not update value previously stored inside MongoDB automatically.
+MongoDB database username. You can make your own but changing it after first run does not update value previously stored inside MongoDB automatically.
 
 ### MONGO_PASSWORD
 
-MongoDB password. You can make your own but changing it after first run does not update value previously stored inside MongoDB automatically.
+MongoDB database password. You can make your own but changing it after first run does not update value previously stored inside MongoDB automatically.
 
 # Startup
 
-The application can be started by running `docker compose up` command in the main project folder. On Windows systems, you can also execute the provided `start.cmd` script file which does the same.
+The application can be started by running `docker compose up` command in the main project folder. Append ` --build` if you need to rebuild the image after code changes. On Windows systems, you can also execute the provided `start.cmd` script file which does the same.
 
 **This will start 3 containers:**
 
