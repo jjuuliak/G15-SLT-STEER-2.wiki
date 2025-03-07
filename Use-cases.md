@@ -1,6 +1,8 @@
 A use case is a description of the ways in which a user interacts with a system or product. 
 
-## Use case: User registration
+## Core system cases
+
+### Use case: User registration
 
 **Description**:
 A new user wants to sign up for the heart health application using their email and password.
@@ -41,7 +43,7 @@ User account is successfully created and user can access the service.
 * Email format invalid -> system notifies the user and requests a valid email.
 
 
-## Use case: User logs in
+### Use case: User logs in
 
 **Description:**
 User accesses their account by entering their email and password to use the heart health application.
@@ -77,7 +79,7 @@ User is successfully logged in and redirected to the dashboard.
 * User forgot password -> system provides a “Forgot Password” option to reset it.
 
 
-## Use case: User logs out
+### Use case: User logs out
 
 **Description:**
 User securely logs out of their account and is redirected to the login or home page.
@@ -106,3 +108,86 @@ User is successfully logged out.
 
 **Alternative path:**<br />
 User closes the browser without logging out -> system auto-logs out user after a set timeout for security.
+
+## Account management
+
+### Use case: User navigates to settings
+**Description:**
+User accesses the settings page from the dashboard to update personal preferences, account details, or application configurations.
+
+**Primary actor:**
+User (a registered person managing their settings).
+
+**Goals:**
+Modify account information, adjust preferences, or configure system settings.
+
+**Stakeholders:**
+User, system administrators.
+
+**Pre-conditions:**
+User is logged into the application, system has a settings menu accessible from the dashboard and chat.
+
+**Post-conditions:**
+User successfully accesses the settings page, user may modify and save settings before exiting.
+
+**Basic flow:**
+* User logs into the application and lands on the dashboard.
+* User clicks the Settings option from the top bar navigation menu.
+* System loads the Settings Page, displaying available options such as:
+  * General (email, password)
+  * Profile (health data)
+  * Language
+  * Security Settings (two-factor authentication, device management)
+  * Appearance (dark mode, font size)
+* User selects a settings category and modifies preferences
+* (User saves changes)
+* System confirms changes and updates the application accordingly.
+
+
+Alternative path:<br />
+User updates settings but internet connection is lost<br />
+-> user modifies settings but loses internet connectivity before saving.<br />
+-> system detects the issue and displays: "Connection lost. Changes were not saved."<br />
+-> user must reattempt saving once the connection is restored.
+
+
+### Use Case: User edits email in settings 
+
+**Description:**
+User navigates to settings in order to update their registered email address.
+
+**Primary actor:**
+User (a registered person updating their account information).
+
+**Goals:**
+Change the email address associated with the user account.
+
+**Stakeholders:**
+User, system administrators.
+
+**Pre-conditions:**
+User is logged into the application, the new email must not be already associated with another account, user’s current view is chat or dashboard.
+
+**Post-conditions:**
+User’s email is updated in the system, system sends a verification email to the new email address, user may need to re-authenticate with the new email.
+
+**Basic flow:**
+* User logs in and navigates to Settings in the top bar from the dashboard or chat.
+* User navigates to General
+* System displays the account details, including the current email.
+* User clicks the "Edit" button next to the email field.
+* System prompts user to enter a new email and confirm the change.
+* User inputs the new email and submits the request.
+* System checks the new email:
+  * Ensures the email format is valid.
+  * Verifies that the email is not already registered.
+* System sends a verification email to the new address with a confirmation link.
+* User receives the email and clicks the verification link.
+* System updates the email in the user’s account and logs the user out.
+* User must log in again using the new email.
+
+**Alternative paths:**<br />
+User enters an invalid email format -> system displays an error message.<br />
+User tries to enter an email already in use -> system notifies the user and prompts them to enter a different email.<br />
+User does not verify the new email -> system does not update the email and continues using the old one.<br />
+User cancels the email change before submitting -> system keeps the existing email.
