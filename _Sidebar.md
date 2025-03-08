@@ -4,7 +4,7 @@
    * Stakeholders
 * [Wireframes](https://github.com/jjuuliak/G15-SLT-STEER-2/wiki/Wireframes)
 * [Requirements](https://github.com/jjuuliak/G15-SLT-STEER-2/wiki/requirements)
-   * [Architecture]
+   * [Architecture](https://github.com/jjuuliak/G15-SLT-STEER-2/wiki/Architecture)
    * [Navigation diagram](https://github.com/jjuuliak/G15-SLT-STEER-2/wiki/Navigation-diagram)
    * [Data model]
 * [Setup instructions](https://github.com/jjuuliak/G15-SLT-STEER-2/wiki/Setup-instructions)
