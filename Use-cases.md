@@ -43,7 +43,7 @@ User account is successfully created and user can access the service.
 * Email format invalid -> system notifies the user and requests a valid email.
 
 
-***
+<br/>
 
 
 ### <u>Use case: User logs in</u>
@@ -81,7 +81,7 @@ User is successfully logged in and redirected to the dashboard.
 * Incorrect email or password entered -> system displays an error message.
 * User forgot password -> system provides a “Forgot Password” option to reset it.
 
-***
+<br/>
 
 ### <u>Use case: User logs out</u>
 
@@ -156,7 +156,7 @@ User updates settings but internet connection is lost<br />
 -> system detects the issue and displays: "Connection lost. Changes were not saved."<br />
 -> user must reattempt saving once the connection is restored.
 
-***
+<br/>
 
 ### <u>Use Case: User edits email in settings</u> 
 
@@ -198,3 +198,130 @@ User enters an invalid email format -> system displays an error message.<br />
 User tries to enter an email already in use -> system notifies the user and prompts them to enter a different email.<br />
 User does not verify the new email -> system does not update the email and continues using the old one.<br />
 User cancels the email change before submitting -> system keeps the existing email.
+
+<br/>
+
+## Chat use cases
+
+### <u>Use case: User navigates to the chat page</u>
+**Description:**
+User navigates to the chat page in order to start a new chat session or to revisit old ones.
+
+**Primary actor:**
+User (logged-in person who wants to chat).
+
+**Goals:**
+To start a new chat session or revisit an old chat.
+
+**Stakeholders:**
+User, system administrators.
+
+**Pre-conditions:**
+User is logged into the application.
+
+**Post-conditions:**
+The user has access to the chat page.
+
+**Basic flow:**
+* User logs into the application and lands on the dashboard.
+* User clicks the Chat option.
+* System loads the chat page, displaying things such as:
+  * A history of chats the user may have had.
+  * A fresh chat session.
+  * A button for creating a new chat.
+* The user has several paths they can choose to follow after landing on the chat page.
+
+
+**Alternative path:**<br/>
+Something goes wrong during navigation, for example a system error or connection is lost -> Navigation fails and the system displays a message specifying the error, reverting to the original state.
+
+<br/>
+
+### <u>Use case: Starting a new chat</u>
+**Description:**
+User starts a new chat session with the chatbot.
+
+**Primary actor:**
+User (logged-in person who wants to start a new chat).
+
+**Goals:**
+To create a new chat session with the chatbot.
+
+**Stakeholders:**
+User, system administrators.
+
+**Pre-conditions:**
+User is logged into the application and on an existing chat session.
+
+**Post-conditions:**
+A new chat is created for the user.
+
+**Basic flow:**
+* User is logged in and looking at an existing chat session.
+* User clicks the "New chat" button.
+* A fresh chat session is shown to the user.
+
+**Alternative paths:**<br/>
+* User is on the dashboard -> User navigates to the chat page and is shown a new chat session.
+* Something goes wrong during chat creation, for example a system error or connection is lost -> Creation fails and the system displays a message specifying the error, reverting to the original state.
+
+<br/>
+
+### <u>Use case: Revisiting an old chat</u>
+**Description:**
+User revisits an old chat they had with the chatbot.
+
+**Primary actor:**
+User (logged-in person who has chat history).
+
+**Goals:**
+To continue or to look at a previous chat session.
+
+**Stakeholders:**
+User, system administrators.
+
+**Pre-conditions:**
+User is logged into the application and has existing chat sesisons.
+
+**Post-conditions:**
+An old chat session is displayed to the user.
+
+**Basic flow:**
+* User logs into the application and lands on the dashboard.
+* User clicks the Chat option.
+* User clicks an old chat session in their history.
+* The old chat session is displayed to the user.
+
+**Alternative path:**<br/>
+Something goes wrong showing the chat, for example a system error or connection is lost -> Showing the chat fails and the system displays a message specifying the error, reverting to the original state.
+
+<br/>
+
+### <u>Use case: Sending a chat message</u>
+**Description:**
+User sends a message in a chat session.
+
+**Primary actor:**
+User (logged-in person sending a chat message).
+
+**Goals:**
+To send a chat message to the chatbot and receive a response.
+
+**Stakeholders:**
+User, system administrators.
+
+**Pre-conditions:**
+User is logged into the application.
+
+**Post-conditions:**
+The user's message is sent and a response from the chatbot is received.
+
+**Basic flow:**
+* User logs into the application and lands on the dashboard.
+* User clicks the Chat option.
+* A new chat session is displayed alongside possible chat history on the side.
+* User sends a message in the new chat session or in one of the old ones.
+* A response from the chatbot is received.
+
+**Alternative path:**<br/>
+Something goes wrong during sending the chat or receiving a response, for example a system error or connection is lost -> Sending the message or receiving a response fails and the system displays a message specifying the error, allowing the user to resend the message.
