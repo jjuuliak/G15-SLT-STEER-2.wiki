@@ -1,5 +1,23 @@
 A use case is a description of the ways in which a user interacts with a system or product. 
 
+
+## Navigation
+* [Core system cases](#core-system-cases)
+  * [Use case: User registration](#use-case-user-registration)
+  * [Use case: User logs in](#use-case-user-logs-in)
+  * [Use case: User logs out](#use-case-user-logs-out)
+* [Account management](#account-management)
+  * [Use case: User navigates to settings](#use-case-user-navigates-to-settings)
+  * [Use case: User edits email in settings](#use-case-user-edits-email-in-settings)
+* [Chat use cases](#chat-use-cases)
+  * [Use case: User navigates to the chat page](#use-case-user-navigates-to-the-chat-page)
+  * [Use case: User starts a new chat](#use-case-user-starts-a-new-chat)
+  * [Use case: User revisits an old chat](#use-case-user-revisits-an-old-chat)
+  * [Use case: User deletes an old chat](#use-case-user-deletes-an-old-chat)
+  * [Use case: User sends a chat message](#use-case-user-sends-a-chat-message)
+
+<br/>
+
 ## Core system cases
 
 ### <u>Use case: User registration</u>
@@ -150,10 +168,10 @@ User successfully accesses the settings page, user may modify and save settings 
 * System confirms changes and updates the application accordingly.
 
 
-Alternative path:<br />
-User updates settings but internet connection is lost<br />
--> user modifies settings but loses internet connectivity before saving.<br />
--> system detects the issue and displays: "Connection lost. Changes were not saved."<br />
+**Alternative path:**<br/>
+User updates settings but internet connection is lost<br/>
+-> user modifies settings but loses internet connectivity before saving.<br/>
+-> system detects the issue and displays: "Connection lost. Changes were not saved."<br/>
 -> user must reattempt saving once the connection is restored.
 
 <br/>
@@ -194,9 +212,9 @@ User’s email is updated in the system, system sends a verification email to th
 * User must log in again using the new email.
 
 **Alternative paths:**<br/>
-User enters an invalid email format -> system displays an error message.<br />
-User tries to enter an email already in use -> system notifies the user and prompts them to enter a different email.<br />
-User does not verify the new email -> system does not update the email and continues using the old one.<br />
+User enters an invalid email format -> system displays an error message.<br/>
+User tries to enter an email already in use -> system notifies the user and prompts them to enter a different email.<br/>
+User does not verify the new email -> system does not update the email and continues using the old one.<br/>
 User cancels the email change before submitting -> system keeps the existing email.
 
 <br/>
@@ -237,7 +255,7 @@ Something goes wrong during navigation, for example a system error or connection
 
 <br/>
 
-### <u>Use case: Starting a new chat</u>
+### <u>Use case: User starts a new chat</u>
 **Description:**
 User starts a new chat session with the chatbot.
 
@@ -267,7 +285,7 @@ A new chat is created for the user.
 
 <br/>
 
-### <u>Use case: Revisiting an old chat</u>
+### <u>Use case: User revisits an old chat</u>
 **Description:**
 User revisits an old chat they had with the chatbot.
 
@@ -281,7 +299,7 @@ To continue or to look at a previous chat session.
 User, system administrators.
 
 **Pre-conditions:**
-User is logged into the application and has existing chat sesisons.
+User is logged into the application and has existing chat sessions.
 
 **Post-conditions:**
 An old chat session is displayed to the user.
@@ -297,7 +315,39 @@ Something goes wrong showing the chat, for example a system error or connection 
 
 <br/>
 
-### <u>Use case: Sending a chat message</u>
+### <u>Use case: User deletes an old chat</u>
+**Description:**
+User deletes a chat session in their chat history.
+
+**Primary actor:**
+User (logged-in person who has chat history).
+
+**Goals:**
+To delete a chat session the user had with the chatbot.
+
+**Stakeholders:**
+User, system administrators.
+
+**Pre-conditions:**
+User is logged into the application and has existing chat sessions.
+
+**Post-conditions:**
+The chat session is deleted and no longer displayed in the history.
+
+**Basic flow:**
+* User logs into the application and lands on the dashboard.
+* User clicks the Chat option.
+* User clicks the settings button of a chat session in their history.
+* User clicks the delete option and confirms the selection.
+* The chat is deleted from the user's history.
+
+**Alternative path:**<br/>
+Something goes wrong deleting the chat, for example a system error or connection is lost -> Deleting the chat fails and the system displays a message specifying the error, reverting to the original state.
+
+<br/>
+
+
+### <u>Use case: User sends a chat message</u>
 **Description:**
 User sends a message in a chat session.
 
