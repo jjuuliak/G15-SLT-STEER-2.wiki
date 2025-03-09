@@ -341,8 +341,9 @@ The chat session is deleted and no longer displayed in the history.
 * User clicks the delete option and confirms the selection.
 * The chat is deleted from the user's history.
 
-**Alternative path:**<br/>
-Something goes wrong deleting the chat, for example a system error or connection is lost -> Deleting the chat fails and the system displays a message specifying the error, reverting to the original state.
+**Alternative paths:**<br/>
+* Something goes wrong deleting the chat, for example a system error or connection is lost -> Deleting the chat fails and the system displays a message specifying the error, reverting to the original state.
+* User doesn't confirm deleting the chat session -> The chat remains in the history.
 
 <br/>
 
