@@ -2,7 +2,7 @@ A use case is a description of the ways in which a user interacts with a system 
 
 ## Core system cases
 
-### Use case: User registration
+### <u>Use case: User registration</u>
 
 **Description**:
 A new user wants to sign up for the heart health application using their email and password.
@@ -43,7 +43,10 @@ User account is successfully created and user can access the service.
 * Email format invalid -> system notifies the user and requests a valid email.
 
 
-### Use case: User logs in
+***
+
+
+### <u>Use case: User logs in</u>
 
 **Description:**
 User accesses their account by entering their email and password to use the heart health application.
@@ -78,8 +81,9 @@ User is successfully logged in and redirected to the dashboard.
 * Incorrect email or password entered -> system displays an error message.
 * User forgot password -> system provides a “Forgot Password” option to reset it.
 
+***
 
-### Use case: User logs out
+### <u>Use case: User logs out</u>
 
 **Description:**
 User securely logs out of their account and is redirected to the login or home page.
@@ -106,12 +110,14 @@ User is successfully logged out.
 * System terminates the user session.
 * System redirects user to the Login Page.
 
-**Alternative path:**<br />
+**Alternative path:**<br/>
 User closes the browser without logging out -> system auto-logs out user after a set timeout for security.
+
+<br/>
 
 ## Account management
 
-### Use case: User navigates to settings
+### <u>Use case: User navigates to settings</u>
 **Description:**
 User accesses the settings page from the dashboard to update personal preferences, account details, or application configurations.
 
@@ -150,8 +156,9 @@ User updates settings but internet connection is lost<br />
 -> system detects the issue and displays: "Connection lost. Changes were not saved."<br />
 -> user must reattempt saving once the connection is restored.
 
+***
 
-### Use Case: User edits email in settings 
+### <u>Use Case: User edits email in settings</u> 
 
 **Description:**
 User navigates to settings in order to update their registered email address.
@@ -186,7 +193,7 @@ User’s email is updated in the system, system sends a verification email to th
 * System updates the email in the user’s account and logs the user out.
 * User must log in again using the new email.
 
-**Alternative paths:**<br />
+**Alternative paths:**<br/>
 User enters an invalid email format -> system displays an error message.<br />
 User tries to enter an email already in use -> system notifies the user and prompts them to enter a different email.<br />
 User does not verify the new email -> system does not update the email and continues using the old one.<br />
