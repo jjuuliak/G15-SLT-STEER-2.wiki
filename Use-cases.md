@@ -15,6 +15,10 @@ A use case is a description of the ways in which a user interacts with a system 
   * [Use case: User revisits an old chat](#use-case-user-revisits-an-old-chat)
   * [Use case: User deletes an old chat](#use-case-user-deletes-an-old-chat)
   * [Use case: User sends a chat message](#use-case-user-sends-a-chat-message)
+* [Dashboard use cases](#dashboard-use-cases)  
+  * [Use case: Viewing health data on dashboard](#use-case-viewing-health-summary-on-dashboard)  
+  * [Use case: User completes health goals](#use-case-user-completes-health-goals)  
+  * [Use case: User wants to edit heart data](#use-case-user-wants-to-edit-heart-data)  
 
 <br/>
 
@@ -376,3 +380,116 @@ The user's message is sent and a response from the chatbot is received.
 
 **Alternative path:**<br/>
 Something goes wrong during sending the chat or receiving a response, for example a system error or connection is lost -> Sending the message or receiving a response fails and the system displays a message specifying the error, allowing the user to resend the message.
+
+## Dashboard use cases
+
+### <u>Use Case: Viewing Health Summary on Dashboard</u>  
+
+**Description:**  
+User accesses the dashboard to view an overview of their heart health metrics, including heart rate, blood pressure, sleep quality, and other tracked health data.  
+
+**Primary Actor:**  
+User (a registered person monitoring their health).  
+
+**Goals:**  
+Gain insights into personal heart health and track progress over time.  
+
+**Stakeholders:**  
+User, system administrators, healthcare professionals (indirectly if information is shared by the user).  
+
+**Pre-conditions:**  
+User is logged into the application, user has previously logged health data (either manually or via integrations), system has stored and processed the user's health metrics.  
+
+**Post-conditions:**  
+User sees an overview of their key health metrics, user can take further actions, such as logging new entries or interacting with the chatbot for insights.  
+
+**Basic Flow:**  
+* User logs into the application and lands on the dashboard.  
+* System displays the following health metrics:  
+  * Heart rate (latest entry + trend graph).  
+  * Blood pressure (recent readings).  
+  * Step count and physical activity progress.  
+  * Sleep tracking (last recorded sleep duration & quality).  
+* User reviews their health data and identifies trends.  
+* User takes optional actions:  
+  * Logs new health data.  
+  * Adjusts health goals.  
+  * Opens the chatbot for personalized recommendations.  
+
+**Alternative Path:**  
+* No health data available:  
+  * System displays a message: *"No health data found. Start logging now!"*  
+  * User is guided to input their first health entry.  
+
+
+### <u>Use Case: User Completes Health Goals</u>  
+
+**Description:**  
+User marks health-related goals as complete through the dashboard interface.  
+
+**Primary Actor:**  
+User (a registered person tracking their health progress).  
+
+**Goals:**  
+Track and acknowledge completion of daily or weekly health goals.  
+
+**Stakeholders:**  
+User, system administrators.  
+
+**Pre-conditions:**  
+User is logged into the application, user has previously set personalized health goals, system has stored these goals on the dashboard.  
+
+**Post-conditions:**  
+User’s completed goals are marked and updated in the dashboard, system updates user’s goal progress metrics, system provides motivational feedback or acknowledgement.  
+
+**Basic flow:**  
+* User accesses the dashboard.  
+* User sees current health goals (e.g., 7000 steps, sleep duration, exercise duration).  
+* User marks a specific goal as **“Completed”**.  
+* System updates the goal’s status on the dashboard.  
+* System visually indicates successful goal completion (e.g., green checkmark, progress bar update).  
+* System displays a motivational message in **Accomplishments** (e.g., *"Great job completing your goal today!"*).  
+* System may prompt user to set a new goal or maintain current goals.  
+
+**Alternative path:**  
+* **User marks goal as completed by mistake:**  
+  * User clicks to undo the goal completion via checkmark.  
+  * System resets the goal to “Incomplete” status.  
+
+
+### <u>Use Case: User Wants to Edit Heart Data</u>  
+
+**Description:**  
+User modifies previously logged heart health data, such as heart rate, blood pressure, or other cardiovascular-related metrics, through the dashboard interface.  
+
+**Primary Actor:**  
+User (a registered person tracking their heart health).  
+
+**Goals:**  
+Update heart-related data to ensure accuracy and maintain correct health records.  
+
+**Stakeholders:**  
+User, system administrators, healthcare professionals (if user shares data).  
+
+**Pre-conditions:**  
+User is logged into the application, user has previously logged heart health data, system has stored and displayed this data in the dashboard.  
+
+**Post-conditions:**  
+User’s heart data is successfully updated, system recalculates trends and insights based on the new data, system ensures that the updated data is saved and accessible.  
+
+**Basic Flow:**  
+* User accesses the dashboard.  
+* User navigates to the **Heart Data** section.  
+* User selects an existing heart health entry (e.g., heart rate, blood pressure).  
+* User clicks the **"Edit"** option.  
+* System allows the user to modify the selected entry.  
+* User enters new data and confirms the changes.  
+* System updates the heart data and refreshes any related metrics or trends.  
+* System displays a confirmation message indicating that the data has been successfully updated.  
+
+**Alternative paths:**  
+* User enters an invalid value -> system detects incorrect formatting (e.g., text instead of numbers) -> system displays an error message and prompts the user to enter a valid value.  
+
+* User cancels the edit -> user exits the edit mode before saving changes -> system retains the original heart data without modifications.  
+
+* System fails to update the data -> system encounters an issue while saving the changes -> system notifies the user: *"Unable to update heart data. Please try again later."*  
