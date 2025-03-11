@@ -1,5 +1,5 @@
-A use case is a description of the ways in which a user interacts with a system or product. 
-
+A use case is a description of the ways in which a user interacts with a system or product. <br/>
+**Note**: as the dashboard design is not finished, some of the use cases in said category are examples.
 
 ## Navigation
 * [Core system cases](#core-system-cases)
@@ -381,7 +381,7 @@ The user's message is sent and a response from the chatbot is received.
 **Alternative path:**<br/>
 Something goes wrong during sending the chat or receiving a response, for example a system error or connection is lost -> Sending the message or receiving a response fails and the system displays a message specifying the error, allowing the user to resend the message.
 
-## Dashboard use cases
+## Dashboard (example) use cases
 
 ### <u>Use Case: Viewing Health Summary on Dashboard</u>  
 
@@ -477,7 +477,7 @@ User is logged into the application, user has previously logged heart health dat
 **Post-conditions:**  
 User’s heart data is successfully updated, system recalculates trends and insights based on the new data, system ensures that the updated data is saved and accessible.  
 
-**Basic Flow:**  
+**Basic flow:**  
 * User accesses the dashboard.  
 * User navigates to the **Heart Data** section.  
 * User selects an existing heart health entry (e.g., heart rate, blood pressure).  
