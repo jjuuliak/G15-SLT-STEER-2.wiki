@@ -15,7 +15,7 @@ A use case is a description of the ways in which a user interacts with a system 
   * [Use case: User revisits an old chat](#use-case-user-revisits-an-old-chat)
   * [Use case: User deletes an old chat](#use-case-user-deletes-an-old-chat)
   * [Use case: User sends a chat message](#use-case-user-sends-a-chat-message)
-* [Dashboard use cases](#dashboard-use-cases)  
+* [Dashboard (example) use cases](#dashboard-example-use-cases)  
   * [Use case: Viewing health data on dashboard](#use-case-viewing-health-summary-on-dashboard)  
   * [Use case: User completes health goals](#use-case-user-completes-health-goals)  
   * [Use case: User wants to edit heart data](#use-case-user-wants-to-edit-heart-data)  
