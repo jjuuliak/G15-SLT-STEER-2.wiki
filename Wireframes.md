@@ -1,3 +1,12 @@
+## Navigation
+* [Log in page](#log-in-page)
+* [Sign up page](#sign-up-page)
+* [Dashboard](#dashboard)
+* [Chat view](#chat-view)
+* [Meal plan page](#meal-plan-page)
+* [Workout plan page](#workout-plan-page)
+* [Hamster family page](#hamster-family-page)
+
 ## Log in page
 <img width="1000" alt="Chat view" src="https://github.com/user-attachments/assets/eea901c9-6cd0-4c57-b0b1-7b718068917b" />
 
