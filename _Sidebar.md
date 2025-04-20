@@ -8,3 +8,4 @@
    * [Navigation diagram](https://github.com/jjuuliak/G15-SLT-STEER-2/wiki/Navigation-diagram)
    * [Data model]
 * [Setup instructions](https://github.com/jjuuliak/G15-SLT-STEER-2/wiki/Setup-instructions)
+* [Prompting](https://github.com/jjuuliak/G15-SLT-STEER-2/wiki/Prompting)
