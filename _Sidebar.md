@@ -3,6 +3,7 @@
    * [Use cases](https://github.com/jjuuliak/G15-SLT-STEER-2/wiki/Use-cases) 
    * Stakeholders
 * [Wireframes](https://github.com/jjuuliak/G15-SLT-STEER-2/wiki/Wireframes)
+* [Design guidelines](https://github.com/jjuuliak/G15-SLT-STEER-2/wiki/Design-guidelines)
 * [Requirements](https://github.com/jjuuliak/G15-SLT-STEER-2/wiki/requirements)
    * [Architecture](https://github.com/jjuuliak/G15-SLT-STEER-2/wiki/Architecture)
    * [Navigation diagram](https://github.com/jjuuliak/G15-SLT-STEER-2/wiki/Navigation-diagram)
