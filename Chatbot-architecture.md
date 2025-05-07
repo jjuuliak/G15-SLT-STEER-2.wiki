@@ -1,4 +1,4 @@
-![architecture drawio](https://github.com/user-attachments/assets/ffd09e0c-e2bd-4a69-b285-8f687e372296)
+![architecture drawio](https://github.com/user-attachments/assets/8c5ad55e-098d-4321-971a-6bbe3a24636f)
 
 ## Vector Storage and Backend Design
 
